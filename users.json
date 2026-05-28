@@ -1,0 +1,34 @@
+[
+    {
+        "name": "Aredee",
+        "password": "Aredee123",
+        "role": "customer",
+        "parkingHistory": [
+            "Gateway: Parked for 1 hour(s).",
+            "Gateway: Parked for 2 hour(s).",
+            "La Lucia: Parked for 2 hour(s)."
+        ],
+        "paymentHistory": [
+            "Paid R15 at Gateway.",
+            "Paid R30 at Gateway.",
+            "Paid R24 at La Lucia."
+        ],
+        "outstandingPayments": []
+    },
+    {
+        "name": "Kool Matope",
+        "password": "Aredee223",
+        "role": "manager",
+        "parkingHistory": [],
+        "paymentHistory": [],
+        "outstandingPayments": []
+    },
+    {
+        "name": "Aredee Kazenga",
+        "password": "Aredee123",
+        "role": "owner",
+        "parkingHistory": [],
+        "paymentHistory": [],
+        "outstandingPayments": []
+    }
+]
